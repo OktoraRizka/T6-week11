@@ -1,3 +1,7 @@
+## Nama : Oktora Rizka Arifin
+## NIM : F1D02410145
+## KELAS : C
+
 ### Tugas Post Manager ini dirancang untuk mengembangkan aplikasi desktop berbasis PySide6 yang digunakan dalam pengelolaan data artikel (post) melalui pemanfaatan API publik. 
 
 ## Beberapa Poin pada tugas 6:
